@@ -4,7 +4,7 @@
 
 * Document formatieren, z. B. Zeilenabstände, Seitenformat und Header setzen
 
-[https://github.com/Edelweiss/beehive/blob/master/src/Papyrillio/BeehiveBundle/Resources/print/bl_format.odt bl_format.odt]
+[bl_format.odt](https://github.com/Edelweiss/beehive/blob/master/src/Papyrillio/BeehiveBundle/Resources/print/bl_format.odt)
 
 * Content extrahieren und leeres Content-XML-Dokument erzeugen
 
@@ -24,7 +24,7 @@ cd ~/beehive/src/Papyrillio/BeehiveBundle/Resources/print
 chmod 666 content.xml
 ```
 
-[https://github.com/Edelweiss/beehive/blob/master/src/Papyrillio/BeehiveBundle/Resources/print/content_null.xml content_null.xml]
+[content_null.xml](https://github.com/Edelweiss/beehive/blob/master/src/Papyrillio/BeehiveBundle/Resources/print/content_null.xml)
 
 ## 2. Daten aus der Datenbank laden
 
@@ -144,7 +144,7 @@ git commit -m 'new BL header pasties for page headers'
 git push edelweiss_write master:master
 ```
 
-Liste der [https://github.com/Edelweiss/beehive/blob/master/src/Papyrillio/BeehiveBundle/Resources/print/postscript/headers.html Sammelüberschriften].
+Liste der [Sammelüberschriften](https://github.com/Edelweiss/beehive/blob/master/src/Papyrillio/BeehiveBundle/Resources/print/postscript/headers.html).
 
 # Nach dem Druck
 
@@ -201,12 +201,12 @@ Zum Beispiel für BL 13 und P. Lond. 1 (Datenbank-Id: 253)
 
 ## 1. Sortierung überprüfen
 
-[http://147.142.225.252/bl/app.php/report/print/13/253 Druckvorschau für P. Lond. 1]
+[Druckvorschau für P. Lond. 1](http://147.142.225.252/bl/app.php/report/print/13/253)
 
 ## 2. Algorithmus für Sortierschlüssel anpassen
 
-[https://github.com/Edelweiss/beehive/blob/master/src/Papyrillio/BeehiveBundle/Entity/Correction.php#L269 Modelklasse für BL-Correction]
+[Modelklasse für BL-Correction](https://github.com/Edelweiss/beehive/blob/master/src/Papyrillio/BeehiveBundle/Entity/Correction.php#L269)
 
 ## 3. Schlüssel neu generieren
 
-[http://147.142.225.252/bl/app.php/system/sort/253 Schlüssel für alle P. Lond. 1-Einträge aktualisieren]
+[Schlüssel für alle P. Lond. 1-Einträge aktualisieren](http://147.142.225.252/bl/app.php/system/sort/253)
