@@ -37,7 +37,47 @@ chmod 666 content.xml
 
 * Exportskript anstoßen
 
-[[http://147.142.225.252/bl/app.php/report/pdf/13]]
+[XML](https://aquila.zaw.uni-heidelberg.de/bl/report/pdf/13)
+
+```xml
+<text:h text:style-name="blPublication" text:outline-level="1">P. Strasb. 3</text:h>
+<table:table table:name="PStrasbIII" table:style-name="PStrasbIII">
+  <table:table-column table:style-name="PStrasbIII.A"/>
+  <table:table-column table:style-name="PStrasbIII.B"/>
+  <table:table-column table:style-name="PStrasbIII.C"/>
+  <table:table-row table:style-name="PStrasbIII.1">
+    <table:table-cell table:style-name="PStrasbIII.A1" office:value-type="string">
+      <text:p text:style-name="blTableContentNumber">131</text:p>
+    </table:table-cell>
+    <table:table-cell table:style-name="PStrasbIII.A1" office:value-type="string">
+      <text:p text:style-name="blTableContentLine">1</text:p>
+    </table:table-cell>
+    <table:table-cell table:style-name="PStrasbIII.C1" office:value-type="string">
+      <text:p text:style-name="blTableContentCorrection">
+Σεβαστοῦ → Αὐγούστου, K.A. Worp, Z.P.E. 151 (2005), S. 155.
+</text:p>
+    </table:table-cell>
+  </table:table-row>
+  <table:table-row table:style-name="PStrasbIII.1">
+    <table:table-cell table:style-name="PStrasbIII.A1" office:value-type="string">
+      <text:p text:style-name="blTableContentNumber">133</text:p>
+    </table:table-cell>
+    <table:table-cell table:style-name="PStrasbIII.A1" office:value-type="string">
+      <text:p text:style-name="blTableContentLine"/>
+    </table:table-cell>
+    <table:table-cell table:style-name="PStrasbIII.C1" office:value-type="string">
+      <text:p text:style-name="blTableContentCorrection">
+Die Ergänzung der Konsuldatierung (B.L. 5, S. 131) ist sehr unsicher, vgl. P. Oxy. 68. 4702, Anm. zu Z. 1.
+</text:p>
+    </table:table-cell>
+  </table:table-row>
+</table:table>
+
+<text:h text:style-name="blPublication" text:outline-level="1">P. Strasb. 4</text:h>
+<table:table table:name="PStrasbIV" table:style-name="PStrasbIV">
+…
+</table:table>
+```
 
 * ODT aktualisieren
 
