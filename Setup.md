@@ -1,3 +1,5 @@
+`php bin/console cache:pool:clear cache.global.clearer`
+
 ## Clone git repository
 
 `https://github.com/Edelweiss/beehive`
