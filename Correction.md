@@ -6,9 +6,9 @@
 `source`
 z.B. _17700_
 
-**Registersuche**
+**!!! Registersuche !!!**
 
-**Neuen Registereintrag anlegen**
+**!!! Neuen Registereintrag anlegen !!!**
 
 ## BL-Daten eingeben
 
@@ -24,10 +24,17 @@ z.B. _133_
 **Edition** (synchronisiert sich automatisch mit Feld **BL_Ed_Nr**)
 `editionTitle` / `edition` / `edition_id`
 
-**Text** irgendeine unbekannte Auto-Funktion
+**!!! Text !!!** `edition_id` + `text` = tm, hgv, ddb & bl
 `text`
+z.B. Edition C.P.R. 5 (edition.sort 312000, edition.id 133) + Text 24 = tm: 34844, ddb: cpr;5;24
 
-**Zeile** sollte automatisch eine Eingabehilfe für die Zeichen _R°_ und _V°_ einblenden
+Aber was passiert mit dieser Info???
+
+schafft es nicht den Text mitzusenden
+
+Eventuell muss auch in Correction.js #form_text durch #correction_new_text ersetzt werden
+
+**!!! Zeile !!!** sollte automatisch eine Eingabehilfe für die Zeichen _R°_ und _V°_ einblenden
 `position`
 
 **Eintrag**
@@ -37,7 +44,7 @@ z.B. _133_
 
 **BL**
 `task.category = bl` `task.description`
-z.B. _SB-Nr?_
+z.B. _rather break up in separate lines?_
 
 **HGV**
 `task.category = hgv` `task.description`
