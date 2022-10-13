@@ -9,6 +9,7 @@ https://docs.google.com/spreadsheets/d/1MFoOfGPS9gxlNPMPXWocehlui68qjGXL_9HhIPth
 # 3. Import
 
 ```bash
+php bin/console list
 php bin/console app:read-fods
 php bin/console app:import
 ```
