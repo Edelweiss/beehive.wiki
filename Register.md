@@ -35,7 +35,11 @@ SELECT * FROM correction_register WHERE register_id IN (74653, 74651, 74652)
 
 DELETE FROM register WHERE id IN (74653, 74651, 74652)
 ```
+# Check
 
+Noch nicht von 252 übernommen (siehe altes Register-Update-Skript)
+
+[UpdateRegister.php](https://github.com/Edelweiss/beehive/blob/master/src/Papyrillio/BeehiveBundle/DataFixtures/ORM/UpdateRegister/UpdateRegister.php)
 
 # Cronjob
 
