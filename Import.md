@@ -19,6 +19,7 @@ default values and columns
   * text
   * position
   * description*
+  * source
   * creator
 
 # 3. Import
