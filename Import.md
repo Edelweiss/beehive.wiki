@@ -6,9 +6,9 @@ https://docs.google.com/spreadsheets/d/1MFoOfGPS9gxlNPMPXWocehlui68qjGXL_9HhIPth
 
 default values and columns
 
-* folder for import file: `/var/www/beehive/data`
 * file name: `import.fods`
 * table name: **beehive**
+* folder for import file: `/var/www/beehive/data`
 * header line: 1
 * no default for header key
 * column names (*required)
