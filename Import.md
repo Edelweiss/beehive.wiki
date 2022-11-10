@@ -40,7 +40,12 @@ sudo chown www-data:www-data data/import.fods
 
 ```bash
 php bin/console list
-php bin/console app:read-fods
-php bin/console app:import
-```
 
+php bin/console app:read-fods
+
+php bin/console app:import dry-run
+php bin/console app:import dry-run --table-name=beehive --header-line=1 --file=import.fods
+
+php bin/console app:import
+php bin/console app:import --table-name=beehive --header-line=1 --file=import.fods
+```
