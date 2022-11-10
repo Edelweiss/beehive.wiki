@@ -46,7 +46,6 @@ php bin/console list
 Der Import-Befehl ist abgeleitet von `ReadFodsCommand`; dieser kann auch separat aufgerufen werden, um die FODS-Datei zu parsen
 ```
 php bin/console app:read-fods
-
 ```
 Import ausführen; mit dry-run-Argument, um den Vorgang lediglich zu simulieren, ohne in die Datenbank zu schreiben
 ```
