@@ -15,3 +15,16 @@
 * (loadProdIntoDev.sql)
 
 ## Update code from git repo
+
+fetch and merge
+clear cache by removing the cached files manually
+
+```
+cd /var/www/beehive
+
+git fetch
+git merge edelweiss/symfony5
+
+sudo rm -rf var/cache/dev/*
+sudo rm -rf var/cache/prod/*
+```
