@@ -8,9 +8,14 @@ default values and columns
 
 * file name: `import.fods`
 * table name: **beehive**
-* folder for import file: `/var/www/beehive/data`
 * header line: 1
 * no default for header key
+* folder for import file: `/var/www/beehive/data`
+```
+scp import.fods ubuntu@129.206.4.62:/var/www/beehive_dev/data/
+scp import.fods ubuntu@129.206.4.62:/var/www/beehive/data/
+```
+
 * column names (*required)
   * compilation_id*
   * compilation_page
