@@ -22,6 +22,16 @@ default values and columns
 * header line: 1
 * no default for header key
 * folder for import file: `/var/www/beehive/data`
+
+get rid of old import files
+```
+cd /var/www/beehive_dev
+sudo rm data/import.fods
+cd /var/www/beehive
+mv data/import.fods data/import_0.fods
+```
+
+upload new import files
 ```
 scp import.fods ubuntu@129.206.4.62:/var/www/beehive_dev/data/
 scp import.fods ubuntu@129.206.4.62:/var/www/beehive/data/
