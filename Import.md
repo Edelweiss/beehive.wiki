@@ -43,7 +43,7 @@ scp import.fods ubuntu@129.206.4.62:/var/www/beehive/data/
 adjust user and group
 ```
 cd /var/www/beehive_dev
-sudo chown www-data:www-data data/import.fods
+sudo chown www-data:www-data data/*.fods
 ```
 
 
