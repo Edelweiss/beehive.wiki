@@ -77,12 +77,12 @@ DELETE cr
   FROM correction c
     LEFT JOIN correction_register cr ON cr.correction_id = c.id
     LEFT JOIN `task` t ON t.correction_id = c.id
-  WHERE c.creator = 'bl_cd_ostraca';
+  WHERE c.creator = 'xxx';
 
 
 DELETE t, c
   FROM correction c
     LEFT JOIN correction_register cr ON cr.correction_id = c.id
     LEFT JOIN `task` t ON t.correction_id = c.id
-  WHERE c.creator = 'bl_cd_ostraca';
+  WHERE c.creator = 'xxx';
 ```
