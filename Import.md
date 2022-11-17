@@ -69,18 +69,20 @@ php bin/console app:import --table-name=beehive --header-line=1 --file=import.fo
 # 4. Daten wieder löschen
 
 ```sql
-SELECT * FROM correction c LEFT JOIN correction_register cr ON cr.correction_id = c.id LEFT JOIN register r ON cr.register_id = r.id LEFT JOIN `task` t ON t.correction_id = c.id WHERE c.creator = 'bl_cd_ostraca'
+SELECT * FROM correction c LEFT JOIN correction_register cr ON cr.correction_id = c.id LEFT JOIN register r ON cr.register_id = r.id LEFT JOIN `task` t ON t.correction_id = c.id WHERE c.creator = 'bl_cd_ostraca';
 ```
 Löschen:
 ```sql
 DELETE cr
-FROM correction c LEFT JOIN correction_register cr ON cr.correction_id = c.id
-LEFT JOIN `task` t ON t.correction_id = c.id
-WHERE c.creator = 'bl_cd_ostraca'
+  FROM correction c
+    LEFT JOIN correction_register cr ON cr.correction_id = c.id
+    LEFT JOIN `task` t ON t.correction_id = c.id
+  WHERE c.creator = 'bl_cd_ostraca';
 
 
 DELETE t, c
-FROM correction c LEFT JOIN correction_register cr ON cr.correction_id = c.id
-LEFT JOIN `task` t ON t.correction_id = c.id
-WHERE c.creator = 'bl_cd_ostraca'
+  FROM correction c
+    LEFT JOIN correction_register cr ON cr.correction_id = c.id
+    LEFT JOIN `task` t ON t.correction_id = c.id
+  WHERE c.creator = 'bl_cd_ostraca';
 ```
