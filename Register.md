@@ -35,7 +35,10 @@ Dann die diese Liste für den Abgleich mit der beehive-Datenbank heranziehen:
 
 ```
 bin/console app:update-register dry-run
+bin/console app:update-register dry-run --separator=, --header=1
+
 bin/console app:update-register
+bin/console app:update-register --separator=, --header=1
 ```
 
 # Kochrezepte zur Fehlerbehandlung im Register
