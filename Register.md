@@ -13,7 +13,7 @@ mit papyX
 * papyX project aufrufen
 * IDNOS aktualisieren (XML)
 * aktualisierte IDNOS in CSV überführen (XML > CSV)
-* Import-CSV-Datei auf Server kopieren
+* Import-CSV-Datei auf Server kopieren (eventuell nötig sie vorher zu löschen wegen Rechten)
 
 ```
 update_git_repositories.sh
@@ -21,6 +21,7 @@ cd ~/projects/papyX
 java -Xms512m -Xmx1536m net.sf.saxon.Transform -o:data/IDNOS.xml -it:GET_IDNOS -xsl:xslt/getIdnos.xsl
 java -Xms512m -Xmx1536m net.sf.saxon.Transform -o:data/IDNOS.csv -it:GET_IDNOS -xsl:xslt/getIdnos_csv.xsl
 scp data/IDNOS.csv ubuntu@129.206.4.62:/var/www/beehive_dev/data/idnos.csv
+sudo chown www-data:www-data data/*
 ```
 Danach eventuell die DCLP-Hybrids im tm;;12345-Format löschen, um 8000 unnötige Registereinträge zu sparen.
 
