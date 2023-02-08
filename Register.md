@@ -1,5 +1,12 @@
 # Update
 
+Der Prozess besteht aus zwei Stufen:
+
+* (1) Liste der derzeit in idp.data vorhandenen TM-Nummern, HGV-Nummern, ddb-hybrids und dclp-hybrids erstellen
+* (2) Diese Liste auf den Server laden und dem Import aus Quelldatei anbieten
+
+## (1) Herauslesen der Idnos
+
 Als Vorstufe die Liste der in idp.data vorhandenen Idnos aktualisieren und als `idno.csv` speichern:
 
 * Speicherort: *data/idno.csv*
@@ -32,7 +39,9 @@ java -Xms512m -Xmx1536m net.sf.saxon.Query -q:idno.xql idpData=../idp.data > idn
 java -Xms512m -Xmx1536m net.sf.saxon.Query -q:idno_csv.xql idpData=../idp.data > idno.csv
 ```
 
-Dann die diese Liste für den Abgleich mit der beehive-Datenbank heranziehen:
+## (2) Registerdaten aktualisieren und ergänzen
+
+Dann die im obigen Prozess erstellte Liste für den Abgleich mit der beehive-Datenbank heranziehen:
 
 ```
 bin/console app:update-register dry-run
