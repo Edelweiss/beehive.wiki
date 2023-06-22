@@ -4,6 +4,12 @@
 
 `https://github.com/Edelweiss/beehive`
 
+## After updating to a new Symfony version
+```
+composer update
+composer update "symfony/*"
+composer update "symfony/*" --with-all-dependencies
+```
 ## Within the project folder create `data` directory and add the following files
 * idno.sh
 * idno.xml
