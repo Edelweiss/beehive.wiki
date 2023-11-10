@@ -3,7 +3,7 @@
 Der Prozess besteht aus zwei Stufen:
 
 * (1) Liste der derzeit in idp.data vorhandenen TM-Nummern, HGV-Nummern, ddb-hybrids und dclp-hybrids erstellen
-* (2) Diese Liste auf den Server laden und dem Import aus Quelldatei anbieten
+* (2) Diese Liste auf den Server laden und dem Import als Quelldatei anbieten
 
 ## (1) Herauslesen der Idnos
 
