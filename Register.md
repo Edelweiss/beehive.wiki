@@ -10,7 +10,7 @@ Der Prozess besteht aus zwei Stufen:
 Als Vorstufe die Liste der in idp.data vorhandenen Idnos aktualisieren und als `idno.csv` speichern:
 
 * Speicherort: *data/idno.csv*
-* Reihenfolge der Felder: HGV, TM, DDB, DCLP, per defaul wird eine Headerzeile erwartet, kann aber mit der Option *header* angegeben werden (`--header=0`)
+* Reihenfolge der Felder: HGV, TM, DDB, DCLP, per default wird eine Headerzeile erwartet, kann aber mit der Option *header* angegeben werden (`--header=0`)
 * Trenner: defaultmäßig Komma, kann aber mit der Option *separator* angegeben werden (`--separator=|`)
 * idp.data: z.B. als Softlink neben `data`-Ordner
 
