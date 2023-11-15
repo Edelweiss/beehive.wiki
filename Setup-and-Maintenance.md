@@ -1,4 +1,4 @@
-`php bin/console cache:pool:clear cache.global.clearer`
+`php bin/console cache:pool:clear cache.global_clearer`
 
 ## Clone git repository
 
