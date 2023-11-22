@@ -9,6 +9,8 @@
 composer update
 composer update "symfony/*"
 composer update "symfony/*" --with-all-dependencies
+(composer require symfony/runtime)
+
 ```
 ## Within the project folder create `data` directory and add the following files
 * idno.sh
