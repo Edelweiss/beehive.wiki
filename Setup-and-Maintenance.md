@@ -39,7 +39,7 @@ sudo rm -rf var/cache/prod/*
 ## prod-Datenbank auf dev überspielen
 prod exportieren
 ```
-mysqldump -u beehive -p beehive > beehive_dump.sql
+mysqldump -u prodprodprod -p prodprodprod > beehive_dump.sql
 ```
 DEFINER-Statements rausschmeißen
 ```
@@ -47,5 +47,5 @@ vi beehive_dump.sql
 ```
 in dev importieren
 ```
-mysql -u beehive_dev -p beehive_dev < beehive_dump.sql 
+mysql -u devdevdevdev -p devdevdevdev < beehive_dump.sql 
 ```
