@@ -5,6 +5,7 @@ https://docs.google.com/spreadsheets/d/1MFoOfGPS9gxlNPMPXWocehlui68qjGXL_9HhIPth
 * column names (**required**)
   * **compilation_id**
   * compilation_page
+  * compilation_index
   * register_id
   * **edition_id**
   * text
