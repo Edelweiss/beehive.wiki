@@ -58,7 +58,7 @@ Gewichtung der Sortierparameter:
 
 ### Beispiele
 
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
 Type | Topic| Tab | Eintrag | Sortierung Type | Sortierung Topic | Sortierung Tab | Schlüssel
 -- | -- | -- | -- | -- | -- | -- | --
 Ghostword | Allgemeiner Wortindex | ἔ | ἔρις (ghost für pap.) | 8 | 72 | 7956 | 8727956_ἔρις (ghost für pap.)
