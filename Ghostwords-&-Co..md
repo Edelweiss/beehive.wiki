@@ -59,7 +59,7 @@ Gewichtung der Sortierparameter:
 ### Beispiele
 
 <google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-Ghostword | Allgemeiner Wortindex | ἐ | ἐπιτέλλω “befehlen, auf etwas vertrauen” | 8 | 72 | 7952 | 8727952_ἐπιτέλλω “befehlen, auf etwas vertrauen”
+Type | Topic| Tab | Eintrag | Sortierung Type | Sortierung Topic | Sortierung Tab | Schlüssel
 -- | -- | -- | -- | -- | -- | -- | --
 Ghostword | Allgemeiner Wortindex | ἔ | ἔρις (ghost für pap.) | 8 | 72 | 7956 | 8727956_ἔρις (ghost für pap.)
 Ghostword | Allgemeiner Wortindex | ζ | ζυτουργεῖον | 8 | 72 | 950 | 8720950_ζυτουργεῖον
