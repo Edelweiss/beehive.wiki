@@ -1,8 +1,6 @@
 # Sortierschlüssel
 
-Formeln können hieraus abgeleitet werden:
-
-https://docs.google.com/spreadsheets/d/1m8ti6e6mRMbrTMy8lDJAqaomeWM1JDE8nyW2rTuOX08/edit?gid=597838776#gid=597838776
+Gewichtung der Sortierparameter:
 
 * Type (*1 000 000)
 * Topic (* 10 000)
@@ -26,12 +24,11 @@ https://docs.google.com/spreadsheets/d/1m8ti6e6mRMbrTMy8lDJAqaomeWM1JDE8nyW2rTuO
 * Sachen = 88
 
 ## Tab
-* Lateinisch (und Demotisch) = 3000
-* Schadhaft = 7000
-* Koptisch = 5000
 * Lateinisch = 2000
+* Lateinisch (und Demotisch) = 3000
+* Koptisch = 5000
+* Schadhaft = 7000
 * Ansonsten der Unicode Point des griechischen Buchstabens
-
 
 ## Technisches
 ### Google-Formeln
