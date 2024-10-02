@@ -6,7 +6,7 @@ https://docs.google.com/spreadsheets/d/1m8ti6e6mRMbrTMy8lDJAqaomeWM1JDE8nyW2rTuO
 
 * Type (*1 000 000)
 * Topic (* 10 000)
-* Tab (* 1000)
+* Tab (1000er)
 
 ## Type (*1 000 000)
 * Neues Wort = 4
@@ -25,13 +25,12 @@ https://docs.google.com/spreadsheets/d/1m8ti6e6mRMbrTMy8lDJAqaomeWM1JDE8nyW2rTuO
 * Fundorte = 80
 * Sachen = 88
 
-## Lemma
+## Tab
 * Lateinisch (und Demotisch) = 3000
 * Schadhaft = 7000
 * Koptisch = 5000
 * Lateinisch = 2000
-
-## UNICODE(C1)
+* Ansonsten der Unicode Point des griechischen Buchstabens
 
 
 ## Technisches
@@ -50,10 +49,7 @@ https://docs.google.com/spreadsheets/d/1m8ti6e6mRMbrTMy8lDJAqaomeWM1JDE8nyW2rTuO
 ```
 =IF(C1="Lateinisch (und Demotisch)", 3000, IF(C1="Schadhaft", 7000, IF(C1="Koptisch", 5000, IF(C1="Lateinisch", 2000, UNICODE(C1)))))
 ```
-ODER 
-```
-UNICODE(C1)
-```
+(Bemerke ```UNICODE(C1)``` am Ende der Formel.)
 
 **Kombination der Formel**
 ```
