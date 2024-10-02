@@ -53,5 +53,5 @@ https://docs.google.com/spreadsheets/d/1m8ti6e6mRMbrTMy8lDJAqaomeWM1JDE8nyW2rTuO
 
 **Kombination der Formel**
 ```
-=CONCATENATE(1000000 * TYPE + 10000 * TOPIC + TAB + GREEK_UNICODE, "_", LEMMA)
+=CONCATENATE(1000000 * TYPE + 10000 * TOPIC + TAB, "_", LEMMA)
 ```
