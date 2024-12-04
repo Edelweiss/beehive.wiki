@@ -1,4 +1,6 @@
-# 1. Collect data in Google Spreadsheet
+# 1. Get raw data
+
+## 1. Collect data in Google Spreadsheet
 
 https://docs.google.com/spreadsheets/d/1MFoOfGPS9gxlNPMPXWocehlui68qjGXL_9HhIPthtKM/edit#gid=1775756227
 
@@ -14,6 +16,10 @@ https://docs.google.com/spreadsheets/d/1MFoOfGPS9gxlNPMPXWocehlui68qjGXL_9HhIPth
   * source
   * creator
   * task_ddb
+
+## 2. Get xml from Pylon
+
+follow the instructions on [papyX::pylon2csv](https://github.com/Edelweiss/papyX/wiki/Scripts#-pylon2csv-boep)
 
 # 2. Convert to FODS and copy to server
 
