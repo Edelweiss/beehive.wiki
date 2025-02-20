@@ -51,7 +51,7 @@ bin/console app:update-register
 bin/console app:update-register --separator=, --header=1
 ```
 
-## (3) Registerdaten aktualisieren und ergänzen
+## (3) beehive::register und beehive::volume verknüfen
 
 Registereinträge mit Volume-Einträgen verknüpfen (DDB und DCLP):
 ```sql
