@@ -51,6 +51,30 @@ bin/console app:update-register
 bin/console app:update-register --separator=, --header=1
 ```
 
+## (3) Registerdaten aktualisieren und ergänzen
+
+Registereinträge mit Volume-Einträgen verknüpfen (DDB und DCLP):
+```sql
+UPDATE register r JOIN `volume` v ON SUBSTRING_INDEX(r.ddb, ';', 2) = v.hybrid SET r.volume_id = v.id WHERE volume_id IS NULL AND ddb IS NOT NULL;
+UPDATE register r JOIN `volume` v ON SUBSTRING_INDEX(r.dclp, ';', 2) = v.hybrid SET r.volume_id = v.id WHERE volume_id IS NULL AND ddb IS NULL AND dclp IS NOT NULL;
+```
+Auf nicht-zugeordnete Registereinträge checken:
+
+```sql
+SELECT * FROM `register` WHERE volume_id IS NULL AND ddb IS NOT NULL;
+SELECT DISTINCT SUBSTRING_INDEX(ddb, ';', 2) FROM `register` WHERE volume_id IS NULL AND ddb IS NOT NULL ORDER BY ddb LIMIT 1000;
+```
+
+Fehlende Registereinträge notfalls ergänzen und obiges Statement zur Verknüpfung erneut auführen. Zum Beispiel:
+
+```sql
+INSERT INTO
+ volume(id, hybrid, title, sort)
+VALUES
+(NULL, 'aegyptus;103', 'Aegyptus 103', 11004),
+(NULL, 'bgu;22', 'BGU 22', 66002);
+```
+
 # Kochrezepte zur Fehlerbehandlung im Register
 
 ## TM/HGV-Nummer in Datenbank nicht unique
