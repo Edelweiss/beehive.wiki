@@ -51,6 +51,13 @@ bin/console app:update-register
 bin/console app:update-register --separator=, --header=1
 ```
 
+In der prod-Umgebung braucht man sudo-Rechte für www-data, `sudo -u www-data`:
+
+```
+sudo -u www-data bin/console app:update-register dry-run --separator=, --header=1
+```
+
+
 ## (3) beehive::register und beehive::volume verknüfen
 
 Registereinträge mit Volume-Einträgen verknüpfen (DDB und DCLP):
