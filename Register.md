@@ -41,7 +41,13 @@ java -Xms512m -Xmx1536m net.sf.saxon.Query -q:idno_csv.xql idpData=../idp.data >
 
 ## (2) Registerdaten aktualisieren und ergänzen
 
-Dann die im obigen Prozess erstellte Liste für den Abgleich mit der beehive-Datenbank heranziehen:
+Um sich das Leben leichter zu machen, kann man vorab alle nicht verwendeten Register-Einträge löschen:
+
+```sql
+DELETE r FROM register r LEFT JOIN correction_register cr ON cr.register_id = r.id WHERE cr.register_id IS NULL
+```
+
+Dann die in Schritt (1) erstellte Liste für den Abgleich mit der beehive-Datenbank heranziehen:
 
 ```
 bin/console app:update-register dry-run
