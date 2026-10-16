@@ -72,7 +72,7 @@ In Beehive unter ```/var/www/beehive_dev``` und ```/var/www/beehive``` den comma
 sudo -u www-data php bin/console app:link-register-to-volume
 ```
 
-***ALT (jetzt in app:link-register-to-volume inkorporiert)***
+**varaltet** (jetzt in app:link-register-to-volume inkorporiert)
 
 Registereinträge mit Volume-Einträgen verknüpfen (DDB und DCLP):
 ```sql
