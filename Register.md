@@ -10,7 +10,7 @@ Der Synchronisierungsprozess besteht aus **3 Stufen**:
 
 ```
 idp.data Idnos        →  CSV-Datei erstellen  →  Register aktualisieren  →  Register & Volume verlinken
-(TM, HGV, DDB, DCLP)     (papyX Java)            (app:update-register)       (app:link-register-to-volume)
+(TM, HGV, DDB, DCLP)     (papyX xslt)            (app:update-register)       (app:link-register-to-volume)
 ```
 
 ---
