@@ -32,13 +32,6 @@ scp data/IDNOS.csv ubuntu@129.206.4.62:/var/www/beehive_dev/data/idnos.csv
 sudo chown www-data:www-data data/*
 ```
 
-alt/experimentell
-```
-cd data
-java -Xms512m -Xmx1536m net.sf.saxon.Query -q:idno.xql idpData=../idp.data > idno.xml
-java -Xms512m -Xmx1536m net.sf.saxon.Query -q:idno_csv.xql idpData=../idp.data > idno.csv
-```
-
 ## (2) Registerdaten aktualisieren und ergänzen
 
 Die in Schritt (1) erstellte Liste für den Abgleich mit der beehive-Datenbank heranziehen. In der ```prod```-Umgebung braucht man ```sudo```-Rechte für www-data, `sudo -u www-data`:
@@ -56,30 +49,6 @@ In Beehive unter ```/var/www/beehive_dev``` und ```/var/www/beehive``` den comma
 
 ```
 sudo -u www-data php bin/console app:link-register-to-volume
-```
-
-**varaltet** (jetzt in app:link-register-to-volume inkorporiert)
-
-Registereinträge mit Volume-Einträgen verknüpfen (DDB und DCLP):
-```sql
-UPDATE register r JOIN `volume` v ON SUBSTRING_INDEX(r.ddb, ';', 2) = v.hybrid SET r.volume_id = v.id WHERE volume_id IS NULL AND ddb IS NOT NULL;
-UPDATE register r JOIN `volume` v ON SUBSTRING_INDEX(r.dclp, ';', 2) = v.hybrid SET r.volume_id = v.id WHERE volume_id IS NULL AND ddb IS NULL AND dclp IS NOT NULL;
-```
-Auf nicht-zugeordnete Registereinträge checken:
-
-```sql
-SELECT * FROM `register` WHERE volume_id IS NULL AND ddb IS NOT NULL;
-SELECT DISTINCT SUBSTRING_INDEX(ddb, ';', 2) FROM `register` WHERE volume_id IS NULL AND ddb IS NOT NULL ORDER BY ddb LIMIT 1000;
-```
-
-Fehlende Registereinträge notfalls ergänzen und obiges Statement zur Verknüpfung erneut auführen. Zum Beispiel:
-
-```sql
-INSERT INTO
- volume(id, hybrid, title, sort)
-VALUES
-(NULL, 'aegyptus;103', 'Aegyptus 103', 11004),
-(NULL, 'bgu;22', 'BGU 22', 66002);
 ```
 
 # Kochrezepte zur Fehlerbehandlung im Register
