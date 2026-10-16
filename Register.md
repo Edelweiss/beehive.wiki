@@ -49,7 +49,7 @@ sudo -u www-data bin/console app:update-register dry-run --separator=, --header=
 In Beehive unter ```/var/www/beehive_dev``` und ```/var/www/beehive``` den command [app:link-register-to-volume](https://github.com/Edelweiss/beehive/blob/symfony5/doc/REGISTER_TO_VOLUME_COMMAND.md) aufrufen:
 
 ```
-sudo -u www-data php bin/console app:link-register-to-volume dry-run
+sudo -u www-data php bin/console app:link-register-to-volume --dry-run
 ```
 
 ## 📚 Weiterführende Ressourcen
