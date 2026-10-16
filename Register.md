@@ -18,18 +18,20 @@ mit papyX
 
 * idp.data updaten
 * papyX project aufrufen
-* IDNOS aktualisieren (XML)
-* aktualisierte IDNOS in CSV überführen (XML > CSV)
-* ⚠️ DCLP-Hybrids im tm;;12345-Format löschen, um 8000 unnötige Registereinträge zu sparen ⚠️
+** IDNOS aktualisieren (XML)
+** aktualisierte IDNOS in CSV überführen (XML > CSV)
+** ⚠️ DCLP-Hybrids im tm;;12345-Format löschen, um 8000 unnötige Registereinträge zu sparen ⚠️
 * Import-CSV-Datei auf Server kopieren (eventuell nötig sie vorher zu löschen wegen Rechten)
 
 ```
 update_git_repositories.sh
+
 cd ~/projects/papyX
 java -Xms512m -Xmx1536m net.sf.saxon.Transform -o:data/IDNOS.xml -it:GET_IDNOS -xsl:xslt/getIdnos.xsl
 java -Xms512m -Xmx1536m net.sf.saxon.Transform -o:data/IDNOS.csv -it:GET_IDNOS -xsl:xslt/getIdnos_csv.xsl
+
 scp data/IDNOS.csv ubuntu@129.206.4.62:/var/www/beehive_dev/data/idnos.csv
-sudo chown www-data:www-data data/*
+
 ```
 
 ## (2) Registerdaten aktualisieren und ergänzen
@@ -37,6 +39,7 @@ sudo chown www-data:www-data data/*
 Die in Schritt (1) erstellte Liste für den Abgleich mit der beehive-Datenbank heranziehen. In der ```prod```-Umgebung braucht man ```sudo```-Rechte für www-data, `sudo -u www-data`:
 
 ```
+sudo chown www-data:www-data data/*
 sudo -u www-data bin/console app:update-register dry-run
 sudo -u www-data bin/console app:update-register dry-run --separator=, --header=1
 
