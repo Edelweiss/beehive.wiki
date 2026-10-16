@@ -73,7 +73,7 @@ DELETE FROM register WHERE id IN (74653, 74651, 74652)
 - [app:update-register Command](./UPDATE_REGISTER_COMMAND.md)
 - [app:link-register-to-volume Command](./REGISTER_TO_VOLUME_COMMAND.md)
 - [RDF Format Documentation](https://papyri.info/docs)
-- Altes Skr
+- Altes Skript: [UpdateRegister.php](https://github.com/Edelweiss/beehive/blob/master/src/Papyrillio/BeehiveBundle/DataFixtures/ORM/UpdateRegister/UpdateRegister.php) (v1, nicht mehr verwendet)
 
 # Check
 
