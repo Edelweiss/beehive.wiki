@@ -18,9 +18,9 @@ mit papyX
 
 * idp.data updaten
 * papyX project aufrufen
-** IDNOS aktualisieren (XML)
-** aktualisierte IDNOS in CSV überführen (XML > CSV)
-** ⚠️ DCLP-Hybrids im tm;;12345-Format löschen, um 8000 unnötige Registereinträge zu sparen ⚠️
+  * IDNOS aktualisieren (XML)
+  * aktualisierte IDNOS in CSV überführen (XML > CSV)
+  * ⚠️ DCLP-Hybrids im tm;;12345-Format löschen, um 8000 unnötige Registereinträge zu sparen ⚠️
 * Import-CSV-Datei auf Server kopieren (eventuell nötig sie vorher zu löschen wegen Rechten)
 
 ```
