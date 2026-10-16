@@ -1,26 +1,21 @@
 # Register Update
 
----
-
-## 🎯 Überblick
-
-Der Synchronisierungsprozess besteht aus **3 Stufen**:
+Der Synchronisierungsprozess besteht aus **4 Stufen**:
 
 ```
-idp.data Idnos        →  CSV-Datei erstellen  →  Register aktualisieren  →  Register & Volume verlinken
-(TM, HGV, DDB, DCLP)     (papyX xslt)            (app:update-register)       (app:link-register-to-volume)
+1️⃣ idp.data Idnos        →  2️⃣ CSV-Datei erstellen  →  3️⃣ Register aktualisieren  →  4️⃣ Register & Volume verlinken
+   (TM, HGV, DDB, DCLP)       (papyX xslt)               (app:update-register)         (app:link-register-to-volume)
 ```
 
----
+## 1️⃣ Aktualisieren von idp.data
 
-Der Prozess besteht aus zwei Stufen:
+```
+update_git_repositories.sh
+```
 
-* (1) Liste der derzeit in idp.data vorhandenen TM-Nummern, HGV-Nummern, ddb-hybrids und dclp-hybrids erstellen
-* (2) Diese Liste auf den Server laden und dem Import als Quelldatei anbieten
+## 2️⃣ Herauslesen der Idnos
 
-## (1) Herauslesen der Idnos
-
-Als Vorstufe die Liste der in idp.data vorhandenen Idnos aktualisieren und als `idno.csv` speichern:
+Als Vorstufe die Liste der in idp.data vorhandenen Idnos als `idno.csv` speichern:
 
 * Speicherort: *data/idno.csv*
 * Reihenfolge der Felder: HGV, TM, DDB, DCLP, per default wird eine Headerzeile erwartet, kann aber mit der Option *header* angegeben werden (`--header=0`)
@@ -29,7 +24,7 @@ Als Vorstufe die Liste der in idp.data vorhandenen Idnos aktualisieren und als `
 
 mit papyX
 
-* idp.data updaten
+
 * papyX project aufrufen
   * IDNOS aktualisieren (XML)
   * aktualisierte IDNOS in CSV überführen (XML > CSV)
@@ -37,7 +32,6 @@ mit papyX
 * Import-CSV-Datei auf Server kopieren (eventuell nötig sie vorher zu löschen wegen Rechten)
 
 ```
-update_git_repositories.sh
 
 cd ~/projects/papyX
 java -Xms512m -Xmx1536m net.sf.saxon.Transform -o:data/IDNOS.xml -it:GET_IDNOS -xsl:xslt/getIdnos.xsl
@@ -47,7 +41,7 @@ scp data/IDNOS.csv ubuntu@129.206.4.62:/var/www/beehive_dev/data/idnos.csv
 
 ```
 
-## (2) Registerdaten aktualisieren und ergänzen
+## 3️⃣ Registerdaten aktualisieren und ergänzen
 
 Die in Schritt (1) erstellte Liste für den Abgleich mit der beehive-Datenbank heranziehen. In der ```prod```-Umgebung braucht man ```sudo```-Rechte für www-data, `sudo -u www-data`:
 
@@ -59,7 +53,7 @@ sudo -u www-data bin/console app:update-register dry-run --separator=, --header=
 ```
 
 
-## (3) beehive::register und beehive::volume verknüfen
+## 4️⃣ beehive::register und beehive::volume verknüfen
 
 In Beehive unter ```/var/www/beehive_dev``` und ```/var/www/beehive``` den command [app:link-register-to-volume](https://github.com/Edelweiss/beehive/blob/symfony5/doc/REGISTER_TO_VOLUME_COMMAND.md) aufrufen:
 
