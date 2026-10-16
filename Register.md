@@ -66,6 +66,14 @@ sudo -u www-data bin/console app:update-register dry-run --separator=, --header=
 
 ## (3) beehive::register und beehive::volume verknüfen
 
+In Beehive unter ```/var/www/beehive_dev``` und ```/var/www/beehive``` den command [app:link-register-to-volume](https://github.com/Edelweiss/beehive/blob/symfony5/doc/REGISTER_TO_VOLUME_COMMAND.md) aufrufen:
+
+```
+sudo -u www-data php bin/console app:link-register-to-volume
+```
+
+***ALT (jetzt in app:link-register-to-volume inkorporiert)***
+
 Registereinträge mit Volume-Einträgen verknüpfen (DDB und DCLP):
 ```sql
 UPDATE register r JOIN `volume` v ON SUBSTRING_INDEX(r.ddb, ';', 2) = v.hybrid SET r.volume_id = v.id WHERE volume_id IS NULL AND ddb IS NOT NULL;
